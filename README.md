@@ -9,10 +9,16 @@ I completed my internship on the DevOps team at Ziraat Teknoloji, where I worked
 - Preparing for the Certified Kubernetes Administrator (CKA) exam
 
 ### Tech
+
+![Tools](https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,kubernetes,nginx,python,git)
+
 **Linux:** Ubuntu, systemd, LVM, ACL, SSH, NTP  
 **Networking:** TCP/IP, DNS, Netplan, iptables, UFW, Nginx  
 **Containers:** Docker, Docker Compose, Kubernetes, kubectl  
 **Languages & tools:** Python, Bash, Git
+
+### Projects
+- **[LFCS Türkçe Notlar](https://github.com/Emiralp-cs/lfcs-turkce-notlar)**: Turkish study notes and hands-on exercises for the Linux Foundation Certified System Administrator exam, organized by the official exam domains.
 
 ### Certifications
 - Linux Foundation Certified System Administrator (LFCS)
