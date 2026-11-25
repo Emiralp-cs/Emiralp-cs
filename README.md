@@ -10,7 +10,7 @@ I completed my internship on the DevOps team at Ziraat Teknoloji, where I worked
 
 ### Tech
 
-![Tools](https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,kubernetes,nginx,python,git)
+![Tools](https://skillicons.dev/icons?i=linux,arch,azure,bash,docker,kubernetes,nginx,python,git)
 
 **Linux:** Ubuntu, systemd, LVM, ACL, SSH, NTP  
 **Networking:** TCP/IP, DNS, Netplan, iptables, UFW, Nginx  
