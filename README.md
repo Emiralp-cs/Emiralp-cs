@@ -10,7 +10,7 @@ I completed my internship on the DevOps team at Ziraat Teknoloji, where I worked
 
 ### Tech
 
-![Tools](https://skillicons.dev/icons?i=linux,arch,azure,bash,docker,kubernetes,python,git)
+![Tools](https://skillicons.dev)
 
 **Linux:** Ubuntu, systemd, LVM, ACL, SSH, NTP  
 **Networking:** TCP/IP, DNS, Netplan, iptables, UFW, Nginx  
@@ -18,10 +18,11 @@ I completed my internship on the DevOps team at Ziraat Teknoloji, where I worked
 **Languages & tools:** Python, Bash, Git
 
 ### Projects
-- **[LFCS Türkçe Notlar](https://github.com/Emiralp-cs/lfcs-turkce-notlar)**: Turkish study notes and hands-on exercises for the Linux Foundation Certified System Administrator exam, organized by the official exam domains.
+- **[LFCS Türkçe Notlar](https://github.com)**: Turkish study notes and hands-on exercises for the Linux Foundation Certified System Administrator exam, organized by the official exam domains.
+- **[My Docker Journey](https://github.com/Emiralp-cs/my-docker-journey)**: Step-by-step Turkish Docker guide with 13 hands-on modules covering Dockerfiles, volumes, networking, multi-stage builds, and Docker Compose, verified with automated GitHub Actions tests.
 
 ### Certifications
 - Linux Foundation Certified System Administrator (LFCS)
 
 ### Contact
-[LinkedIn](https://www.linkedin.com/in/emir-alp-esmergul/) · emiralpp.1@gmail.com
+[LinkedIn](https://linkedin.com) · emiralpp.1@gmail.com
